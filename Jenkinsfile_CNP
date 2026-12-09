@@ -8,7 +8,7 @@
 def type = "java"
 def product = "opal"
 def component = "rm-service"
-
+def branchesToSync = ['demo', 'perftest', 'ithc']
 withInfraPipeline(product) {
     enableSlackNotifications('#opal-builds')
     syncBranchesWithMaster(branchesToSync)
