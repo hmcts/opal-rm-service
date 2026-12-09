@@ -1,5 +1,3 @@
-# Replaced by https://github.com/hmcts/opal-maintenance-service
-
 # opal-rm-service
 
 Opal Reciprocal Maintenance service.
