@@ -49,7 +49,7 @@ configurations {
 }
 
 ext {
-  lombokVersion = '1.18.46'
+  lombokVersion = '1.18.48'
   mapstructVersion = '1.6.3'
 }
 
